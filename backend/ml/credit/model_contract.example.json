@@ -1,0 +1,16 @@
+{
+  "_readme": "EXAMPLE ONLY. Copy to model_contract.json and replace every value with what inspect_model.py and your Colab notebook show.",
+  "versions": { "scikit-learn": "REPLACE", "xgboost": "REPLACE" },
+  "pipeline_key": "REPLACE",
+  "features_key": "REPLACE",
+  "column_names": { "home_ownership": "home_ownership", "purpose": "purpose" },
+  "preprocess_function": null,
+  "positive_class": 1,
+  "thresholds": {
+    "low_upper_key": "REPLACE",
+    "high_lower_key": "REPLACE",
+    "at_low_upper": "Medium",
+    "at_high_lower": "High"
+  },
+  "ranges_key": "REPLACE"
+}
